@@ -6,6 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // GitHub Pages(dnjsdb0605.github.io/chess/)에서 열리도록 상대 경로로 빌드
+    base: './',
     plugins: [
       react(),
       tailwindcss(),

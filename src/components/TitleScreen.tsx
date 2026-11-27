@@ -14,7 +14,7 @@ interface TitleScreenProps {
   onStartGame: () => void;
 }
 
-const BACKDROP_URL = '/src/assets/images/chess_study_backdrop_1795494883436.jpg';
+const BACKDROP_URL = `${import.meta.env.BASE_URL}src/assets/images/chess_study_backdrop_1795494883436.jpg`;
 
 const DIFFICULTY_INFO: Record<Difficulty, { label: string; desc: string }> = {
   easy: { label: '초급', desc: '편안한 입문 대국 · 가벼운 수읽기' },
