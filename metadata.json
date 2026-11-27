@@ -1,0 +1,8 @@
+{
+  "name": "Grandmaster Chess — 웹 체스",
+  "description": "1인용 AI 대전(초급/중급/상급)과 2인용 로컬 패스 앤 플레이를 지원하는 반응형 클래식 웹 체스 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
